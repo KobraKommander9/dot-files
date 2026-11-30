@@ -1,6 +1,6 @@
 #!/usr/bin/env zsh
 
-export PATH=$PATH:$HOME/bin:$HOME/.local/bin
+export PATH=$HOME/bin:$PATH:$HOME/.local/bin
 
 # General
 source "$HOME/.config/zsh/plugins.zsh"
@@ -28,4 +28,7 @@ unset s
 eval "$(starship init zsh)"
 
 # bun completions
-[ -s "/Users/kobrakommander9/.bun/_bun" ] && source "/Users/kobrakommander9/.bun/_bun"
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
+
+# Config files append to the PATH scalar, which bypasses -U; dedup once at the end.
+typeset -U path
