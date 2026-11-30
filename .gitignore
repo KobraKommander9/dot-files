@@ -8,3 +8,6 @@
 
 # OSX stuff
 .DS_Store
+
+# Claude Code org-synced skills (managed by Claude Code)
+/claude/.claude/skills/synced/
